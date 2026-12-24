@@ -1,0 +1,16 @@
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\bin\Debug\net11.0\Assignment04_01.exe
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\bin\Debug\net11.0\Assignment04_01.deps.json
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\bin\Debug\net11.0\Assignment04_01.runtimeconfig.json
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\bin\Debug\net11.0\Assignment04_01.runtimeconfig.dev.json
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\bin\Debug\net11.0\Assignment04_01.dll
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\bin\Debug\net11.0\Assignment04_01.pdb
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\Assignment04_01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\Assignment04_01.AssemblyInfoInputs.cache
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\Assignment04_01.AssemblyInfo.cs
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\Assignment04_01.csproj.CoreCompileInputs.cache
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\Assignment04_01.dll
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\refint\Assignment04_01.dll
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\Assignment04_01.pdb
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\Assignment04_01.genruntimeconfig.cache
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\ref\Assignment04_01.dll
+C:\Users\ACER\OneDrive\Desktop\Advance Program\Assignment04_StudentID\Assignment04_01\obj\Debug\net11.0\Assignme.48A6820F.Up2Date
